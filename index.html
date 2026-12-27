@@ -89,78 +89,13 @@
     <!-- Center Content Stack -->
     <div class="flex flex-col items-center text-center my-auto">
 
-      <!-- 1. Circular Emblem Logo Badge -->
-      <div class="relative mb-6 group select-none">
-        <!-- Outer Ambient Glow Ring -->
-        <div class="w-[186px] h-[186px] rounded-full p-[3px] bg-gradient-to-b from-forest-500 via-forest-700 to-forest-950 shadow-badge-glow transition-transform duration-300 group-hover:scale-[1.02]">
-          <!-- Inner Dark Green Gradient Circle -->
-          <div class="relative w-full h-full rounded-full bg-gradient-to-b from-[#064E3B] via-[#04392B] to-[#022C22] flex flex-col items-center justify-between py-4 px-3 overflow-hidden">
-
-            <!-- Subtle Radial Inner Spotlight -->
-            <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_28%,rgba(16,185,129,0.28),transparent_68%)]"></div>
-
-            <!-- Dashed Concentric Inner Ring -->
-            <div class="pointer-events-none absolute inset-[7px] rounded-full border border-dashed border-emerald-300/40"></div>
-
-            <!-- Custom SVG Crown / Market-Star Emblem -->
-            <div class="relative z-10 mt-1 flex items-center justify-center">
-              <svg width="64" height="58" viewBox="0 0 80 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="SHRI BAZZAR Crown Emblem">
-                <defs>
-                  <linearGradient id="crownMain" x1="40" y1="6" x2="40" y2="56" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#FFFFFF" />
-                    <stop offset="65%" stop-color="#D1FAE5" />
-                    <stop offset="100%" stop-color="#6EE7B7" />
-                  </linearGradient>
-                  <linearGradient id="goldAccent" x1="40" y1="4" x2="40" y2="66" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#FDE68A" />
-                    <stop offset="50%" stop-color="#F59E0B" />
-                    <stop offset="100%" stop-color="#34D399" />
-                  </linearGradient>
-                  <filter id="emblemGlow" x="-20%" y="-20%" width="140%" height="140%">
-                    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#10B981" flood-opacity="0.55" />
-                  </filter>
-                </defs>
-
-                <!-- Radiating Accent Lines -->
-                <line x1="10" y1="44" x2="22" y2="42" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" />
-                <line x1="70" y1="44" x2="58" y2="42" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" />
-
-                <!-- Crown & Market Star Silhouette -->
-                <g filter="url(#emblemGlow)">
-                  <!-- Center Spear / Star Spire -->
-                  <path d="M40 6L46.5 23L40 20L33.5 23L40 6Z" fill="url(#crownMain)" />
-                  <!-- Left & Right Sweeping Crown Wings -->
-                  <path d="M16 18C16 29 23 38 35 40V27L25 31L16 18Z" fill="url(#crownMain)" />
-                  <path d="M64 18C64 29 57 38 45 40V27L55 31L64 18Z" fill="url(#crownMain)" />
-                  <!-- Center Shield Pillar -->
-                  <rect x="37.5" y="21" width="5" height="22" rx="2.5" fill="url(#crownMain)" />
-                  <!-- Three Horizontal Prosperity Bars -->
-                  <rect x="31" y="26.5" width="18" height="2.4" rx="1.2" fill="#022C22" />
-                  <rect x="32.5" y="30.5" width="15" height="2.4" rx="1.2" fill="#022C22" />
-                  <!-- Crown Base Collar & Pedestal -->
-                  <rect x="27" y="42.5" width="26" height="4" rx="2" fill="url(#goldAccent)" />
-                  <path d="M33 49H47L44 54H36L33 49Z" fill="url(#crownMain)" />
-                  <!-- Center Gem -->
-                  <circle cx="40" cy="44.5" r="2.2" fill="#022C22" />
-                  <!-- Vertical Stem Down to Banner -->
-                  <rect x="39" y="54" width="2" height="12" fill="url(#goldAccent)" opacity="0.85" />
-                </g>
-              </svg>
-            </div>
-
-            <!-- Bold Italic Brand Ribbon Strip -->
-            <div class="relative z-10 w-full py-1.5 px-2 bg-gradient-to-r from-transparent via-forest-700/80 to-transparent border-y border-emerald-400/25">
-              <span class="block font-display font-black italic text-[17.5px] leading-none tracking-tight text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)] whitespace-nowrap">
-                SHRI BAZZAR
-              </span>
-            </div>
-
-            <!-- Subtitle Inside Emblem -->
-            <span class="relative z-10 mb-0.5 text-[9.5px] font-bold tracking-[0.24em] text-emerald-200/95 uppercase">
-              ORIGINAL APP
-            </span>
-          </div>
-        </div>
+      <!-- 1. Uploaded Brand Logo -->
+      <div class="relative mb-6 flex items-center justify-center">
+        <img
+          src="./Shri%20Bazar%20Crowned%20Shopping%20Logo.png"
+          alt="Shri Bazar logo"
+          class="w-[186px] h-[186px] object-contain rounded-full"
+        />
       </div>
 
       <!-- 2. Live Status Pill -->
@@ -207,23 +142,20 @@
         </span>
       </div>
 
-      <!-- 7. Primary CTA Button -->
-      <button
+      <!-- 7. Primary CTA Button: direct APK download -->
+      <a
         id="download-apk-btn"
-        type="button"
+        href="./Shree%20Bazar.apk"
+        download="Shree Bazar.apk"
+        type="application/octet-stream"
         class="cta-btn relative w-full overflow-hidden rounded-full bg-gradient-to-r from-forest-900 via-forest-800 to-forest-700 hover:from-forest-950 hover:to-forest-800 text-white py-4 px-6 shadow-emerald-glow transition-all duration-200 flex items-center justify-center gap-3 cursor-pointer group"
       >
-        <!-- Subtle Moving Light Shimmer -->
         <span class="pointer-events-none absolute inset-0 w-1/2 h-full bg-gradient-to-r from-transparent via-white/20 to-transparent animate-shimmer"></span>
-
-        <!-- White Android Icon -->
         <i class="fa-brands fa-android text-[22px] text-white transition-transform duration-200 group-hover:scale-110"></i>
-
-        <!-- Bold Uppercase Label -->
         <span class="font-display font-extrabold text-[17px] tracking-[0.05em] uppercase">
           DOWNLOAD APK
         </span>
-      </button>
+      </a>
 
       <!-- 8. Trust & Metadata Row -->
       <div class="mt-3.5 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[12px] font-semibold text-slate-600">
